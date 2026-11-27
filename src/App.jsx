@@ -30,7 +30,7 @@ const CONFIG = {
       caption: "Forever my favourite person."
     },
     {
-      image: "/photos/memory5.webp",
+      image: "/photos/memory8.webp",
       caption: "Forever my favourite person."
     },
     {
