@@ -285,7 +285,7 @@ function App() {
             onClick={() => setShowHint(!showHint)}
           >
             {showHint
-              ? `Your secret code is ${CONFIG.passkey}`
+              ? "You've lived the story, Now remember its beginning"
               : "A little clue awaits above"}
           </button>
 
