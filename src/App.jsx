@@ -10,31 +10,31 @@ const CONFIG = {
 
   memories: [
     {
-      image: "/photos/memory1.jpg",
+      image: "/photos/memory1.webp",
       caption: "The day our story began."
     },
     {
-      image: "/photos/memory2.jpg",
+      image: "/photos/memory2.webp",
       caption: "One of my favourite memories."
     },
     {
-      image: "/photos/memory3.jpg",
+      image: "/photos/memory3.webp",
       caption: "Every moment with you."
     },
     {
-      image: "/photos/memory4.jpg",
+      image: "/photos/memory4.webp",
       caption: "Forever my favourite person."
     },
     {
-      image: "/photos/memory4.jpg",
+      image: "/photos/memory4.webp",
       caption: "Forever my favourite person."
     },
     {
-      image: "/photos/memory5.jpg",
+      image: "/photos/memory5.webp",
       caption: "Forever my favourite person."
     },
     {
-      image: "/photos/memory6.jpg",
+      image: "/photos/memory6.webp",
       caption: "Forever my favourite person."
     },
   ],
