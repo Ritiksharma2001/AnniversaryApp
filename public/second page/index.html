@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <title>anniversary-app</title>
+</head>
+<body>
+    
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,500&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <main class="page-shell">
+
+        <p class="eyebrow">A Little Book for You</p>
+    
+        <h1>Little Things I Want Tell You</h1>
+    
+        <div class="book-stage">
+    
+          <article
+            class="quote-card"
+            id="quoteCard"
+            role="button"
+            tabindex="0"
+            aria-label="Click to turn the page"
+          >
+    
+            <div class="card-top">
+              <span class="ornament"></span>
+              <span>Just For You</span>
+              <span class="ornament"></span>
+            </div>
+    
+            <div class="quote-content">
+    
+              <div class="quote-mark">“</div>
+    
+              <p class="quote-text" id="quoteText"></p>
+    
+              <div
+                class="image-placeholder"
+                id="imagePlaceholder"
+              ></div>
+    
+            </div>
+    
+            <div class="card-bottom">
+    
+              <span>Made With Love</span>
+    
+              <span
+                class="page-count"
+                id="pageCount"
+              >
+                Page 1/11
+              </span>
+    
+            </div>
+    
+          </article>
+    
+        </div>
+    
+        <nav class="controls">
+    
+          <button id="prevBtn" type="button">
+            ← Previous
+          </button>
+    
+          <button id="nextBtn" type="button">
+            Next →
+          </button>
+    
+        </nav>
+    
+        <p class="hint">
+          You can also tap the card to turn the page ✦
+        </p>
+
+        <a href="../index.html" class="back-home">
+          ← Back to Main Website
+        </a>
+        
+      </main>
+    
+     
+
+  <script src="script.js"></script>
+</body>
+</html>
