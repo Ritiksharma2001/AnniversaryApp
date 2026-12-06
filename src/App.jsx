@@ -39,7 +39,7 @@ const CONFIG = {
 
 Happy Birthday to the most importand person in my life.
 
-I don't know how to put everything I feel into words, but I want you to know how special you are to me.
+I don't know how to make you feel special, but I want you to know how special you are to me so i create this website for you.
 
 Every little moment with you becomes a memory I want to keep forever. Your smile, your laughter, your presence — everything about you makes my world a little brighter.
 
