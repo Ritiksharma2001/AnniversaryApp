@@ -37,7 +37,7 @@ const CONFIG = {
 
   letter: `My Dearest Love,
 
-Happy Birthday to the most beautiful person in my world.
+Happy Birthday to the most importand person in my life.
 
 I don't know how to put everything I feel into words, but I want you to know how special you are to me.
 
